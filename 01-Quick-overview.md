@@ -4,18 +4,22 @@
 
 ## The factory structure
 This has been developed with IntelliJ, but your could use Eclipse.<br>
-The tests and the libs are in a Test folder `java/com/fanaticaltest/test_factory_demo`. So you could have your main in a Java folder. But ideally, you should have in a separate project.
+The tests and the libs are in a Test folder. So you could have your main in a Java folder. But ideally, you should have in a separate project.
 
 ### Root of the Test folder
+`java/com/fanaticaltest/test_factory_demo`<br>
 CukesRunner.java : Is the glue for Cucumber and the test entry point
 
 ### "api" folder
+`java/com/fanaticaltest/test_factory_demo/api`<br>
 Are the commun function used to interact with the api.
 
 ### "cucumber" folder
+`java/com/fanaticaltest/test_factory_demo/cucumber`<br>
 Is the implementation of each steps defines in the cucumber file.
 
 ### "lib" folder
+`java/com/fanaticaltest/test_factory_demo/lib`<br>
 There are severals library that handles the main features: 
 * BasePage.java : Is a Selenium helper.
 * LogTest.java : Allows to record the test result in a database. The service is also availble in github FataticalTest/ft-test-log.
@@ -25,6 +29,7 @@ There are severals library that handles the main features:
 * Tags.java : handles the cucumber tags.
 
 ### "page" folder
+`java/com/fanaticaltest/test_factory_demo/page`<br>
 Are the commun function used to interact with the HTML page
 
 
