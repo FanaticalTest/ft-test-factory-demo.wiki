@@ -4,7 +4,7 @@
 
 ## The factory structure
 This has been developed with IntelliJ, but your could use Eclipse.<br>
-The tests and the libs are in a Test folder. So you could have your main in a Java folder. But ideally, you should have in a separate project.
+The tests and the libs are in a Test folder `java/com/fanaticaltest/test_factory_demo`. So you could have your main in a Java folder. But ideally, you should have in a separate project.
 
 ### Root of the Test folder
 CukesRunner.java : Is the glue for Cucumber and the test entry point
