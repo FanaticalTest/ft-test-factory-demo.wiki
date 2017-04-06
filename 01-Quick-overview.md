@@ -2,6 +2,7 @@
 * Java 8.111
 * selenium 3.0.1
 * restassured 3.0.1
+* ft-test-log 1.0.1
 * Docker (optional)
 
 ## The factory structure
