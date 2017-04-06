@@ -7,6 +7,10 @@ This has been developed with IntelliJ, but your could use Eclipse.<br>
 The tests and the libs are in a Test folder. So you could have your main in a Java folder. But ideally, you should have in a separate project.
 
 ### Root of the Test folder
+* Factory (bellow for more details)
+* Ressources that the config file and the feature file (cucumber)
+
+### Root of the factory folder
 `java/com/fanaticaltest/test_factory_demo`<br>
 CukesRunner.java : Is the glue for Cucumber and the test entry point
 
@@ -31,5 +35,8 @@ There are severals library that handles the main features:
 ### "page" folder
 `java/com/fanaticaltest/test_factory_demo/page`<br>
 Are the commun function used to interact with the HTML page
+
+## Cucumber
+TODO
 
 
