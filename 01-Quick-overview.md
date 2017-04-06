@@ -9,7 +9,7 @@ This has been developed with IntelliJ, but your could use Eclipse.<br>
 The tests and the libs are in a Test folder. So you could have your main in a Java folder. But ideally, you should have in a separate project.
 
 ### Root of the Test folder
-`/src/test/`<br>
+`/src/test/`
 * Factory (bellow for more details)
 * Ressources that the config file and the feature files (cucumber)
 
