@@ -8,7 +8,7 @@ The tests and the libs are in a Test folder. So you could have your main in a Ja
 
 ### Root of the Test folder
 * Factory (bellow for more details)
-* Ressources that the config file and the feature file (cucumber)
+* Ressources that the config file and the feature files (cucumber)
 
 ### Root of the factory folder
 `java/com/fanaticaltest/test_factory_demo`<br>
