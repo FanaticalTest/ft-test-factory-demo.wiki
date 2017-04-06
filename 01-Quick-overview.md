@@ -41,7 +41,7 @@ There are severals library that handles the main features:
 Are the commun function used to interact with the HTML page
 
 ## Cucumber
-* Check this [wiki](https://en.wikipedia.org/wiki/Behavior-driven_development) for understand BDD.
+* Check this [wiki](https://en.wikipedia.org/wiki/Behavior-driven_development) to understand BDD.
 * Check this [reference page](https://cucumber.io/docs/reference) for how it works.
 
 
