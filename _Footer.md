@@ -1,1 +1,1 @@
-[Twitter](https://twitter.com/fanaticaltest) [Blog](http://www.fanaticaltest.com)
+[Twitter](https://twitter.com/fanaticaltest) | [Blog](http://www.fanaticaltest.com)
